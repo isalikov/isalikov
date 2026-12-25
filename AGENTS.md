@@ -1,11 +1,11 @@
-# isalikov — personal CV website
+# isalikov — GitHub profile
 
 Instructions for any AI coding agent working in this repository (Claude Code, Codex, Cursor,
 Gemini CLI, Copilot, …). Claude Code reads this file through `CLAUDE.md`; other tools read
 `AGENTS.md` directly.
 
-Personal website built with [Astro](https://astro.build). The site is a CV: who I am,
-experience, skills, education, contacts. Static output, content-first, fast, printable.
+This repository holds the owner's GitHub profile page. GitHub shows `README.md` on
+https://github.com/isalikov. There is no website and no application code here.
 
 ## Hard rules
 
@@ -28,21 +28,12 @@ experience, skills, education, contacts. Static output, content-first, fast, pri
 If a command is blocked or not allowed, do not look for a workaround. Explain what you wanted
 to check and ask the owner to run it.
 
-## Stack & conventions
+## Conventions
 
-- Astro (latest stable), TypeScript strict, static output (`output: 'static'`).
-- Toolchain: Node.js (latest LTS) and pnpm (latest) are managed by [mise](https://mise.jdx.dev)
-  via `mise.toml`; resolved versions are pinned in `mise.lock`. Run `mise install` once.
-  Use `pnpm` for everything; never `npm`, `yarn`, `bun` or `npx`. Do not install packages unless the owner asks.
-- CV data lives in content collections (`src/content/`) or typed data files (`src/data/`),
-  never hard-coded inside components. Components render data; they do not own it.
-- Zero client-side JavaScript by default. Add a framework island only when interaction truly
-  needs it, and say so in the reply.
-- Styling: scoped `<style>` in `.astro` files plus CSS custom properties defined once in a
-  global stylesheet. Support light/dark via `prefers-color-scheme` and a print stylesheet
-  (a CV must print cleanly to one or two A4 pages).
-- Accessibility: semantic landmarks, one `<h1>`, real links for contacts, visible focus states.
-- SEO: `<title>`, meta description, canonical URL, Open Graph tags, `JSON-LD` `Person` schema.
+- `README.md` is the product. It must read well on GitHub in light and dark themes, on desktop and mobile.
+- Use GitHub-flavored Markdown. Use HTML only when Markdown cannot do the job.
+- Use `pnpm` if a command needs a package runner; never `npm`, `yarn`, `bun` or `npx`.
+  Do not install packages unless the owner asks.
 
 ## CV writing rules
 
@@ -53,26 +44,25 @@ to check and ask the owner to run it.
 
 ## Workflow for a typical change
 
-1. Read the closest existing file (component, layout, or content entry) and match its shape.
-2. Make the change.
-3. Run typecheck (rule 3). Report errors as `file:line` with a plain-words meaning.
-4. Tell the owner what to look at in the dev server.
-5. End with the suggested commit message (rule 2).
+1. Read `README.md` and the `plain-writing` guide.
+2. Make the change. Check each fact against its source.
+3. Tell the owner what to look at in the rendered README.
+4. End with the suggested commit message (rule 2).
 
 ## Detailed guides
 
 Step-by-step guides live in `.claude/skills/*/SKILL.md`. They are plain Markdown and apply to
 any agent; read the relevant one before starting:
 
-- `.claude/skills/cv-content/SKILL.md` — add or edit CV data (schema, writing rules).
-- `.claude/skills/astro-component/SKILL.md` — components, layouts, pages, print and dark mode.
-- `.claude/skills/typecheck/SKILL.md` — the only allowed verification and how to read its output.
+- `.claude/skills/plain-writing/SKILL.md` — how to write any text a visitor reads (README, CV, page copy).
+- `.claude/skills/github-profile-authority-page/SKILL.md` — profile structure and pinned projects.
+  Ignore its "Arthur-specific" section.
 - `.claude/skills/commit-message/SKILL.md` — commit message format and types.
 
 ## Tool-specific notes
 
 - **Claude Code**: `CLAUDE.md` imports this file. Rules 1, 3 and 4 are enforced by a
   PreToolUse hook and permission rules in `.claude/settings.json`; rule 2 by a Stop hook.
-  The guides above are also available as slash commands (`/cv-content`, `/astro-component`,
-  `/typecheck`, `/commit-message`).
+  The guides above are also available as slash commands (`/plain-writing`,
+  `/github-profile-authority-page`, `/commit-message`).
 - **Other agents**: nothing is enforced mechanically. Follow the rules as written.

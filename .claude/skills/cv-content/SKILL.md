@@ -19,6 +19,8 @@ or `src/data/*.ts`. Components read from there.
 
 ## Writing rules for CV text
 
+Read `.claude/skills/plain-writing/SKILL.md` first. The rules below are specific to the CV.
+
 - Bullet points start with a strong verb in past tense (present for the current role).
 - One idea per bullet, with an outcome or number where honest: "Cut p95 latency from 800 ms to 120 ms".
 - No first-person pronouns, no buzzword lists, no "responsible for".
