@@ -5,7 +5,7 @@
 **Lead AI and Delivery Engineer**<br>
 Limassol, Cyprus
 
-<a href="mailto:salikovpro@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0969da?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>&nbsp;<a href="https://linkedin.com/in/isalikov"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square"></a>&nbsp;<a href="https://t.me/runwithiakov"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-0969da?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>&nbsp;<a href="https://dev.to/isalikov"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-0969da?style=flat-square&amp;logo=devdotto&amp;logoColor=white"></a>
+<a href="mailto:salikovpro@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0969da?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>&nbsp;<a href="https://linkedin.com/in/isalikov"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969da?style=flat-square"></a>&nbsp;<a href="https://t.me/uralcoder"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-0969da?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>&nbsp;<a href="https://dev.to/isalikov"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-0969da?style=flat-square&amp;logo=devdotto&amp;logoColor=white"></a>
 
 </div>
 
