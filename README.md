@@ -1,28 +1,36 @@
-## Hi, I'm Iakov 👋
+# Hi, I'm Iakov
 
-Generalist software engineer from Limassol, Cyprus — building products, developer tools, and open-source infrastructure.
-By day I work on fintech web platforms: design systems, trading and back-office apps, and AI-assisted developer tooling.
-By night I write small, sharp tools in C, Rust, and TypeScript.
+I am a software engineer in Limassol, Cyprus. I lead AI and delivery work at a fintech company.
 
-### 🛠 Featured projects
+I have worked on frontend, backend and production deployment since 2015. I like to see the finished
+product more than I like any single technology, so I learned each part that a product needs.
+Now that AI agents write much of the code, this helps me find the weak points of a product early.
 
-| Project | What it is | Stack |
+[Email](mailto:salikovpro@gmail.com) · [LinkedIn](https://linkedin.com/in/isalikov) · [Telegram](https://t.me/runwithiakov) · [dev.to](https://dev.to/isalikov)
+
+## Open source
+
+| Project | What it does | Stack |
 | --- | --- | --- |
-| [**@vacano/ui**](https://github.com/vacano-house/vacano-ui) | React 19 component library — 50+ components, 1800+ icons, forms. [Docs](https://ui.vacano.io) · [Storybook](https://ui.vacano.io/storybook/) | TypeScript · React · Emotion |
-| [**hq-cropper**](https://github.com/isalikov/hq-cropper) | Zero-dependency, framework-agnostic image cropper for crisp avatars and thumbnails. [Docs & demo](https://hqcropper.dev) | TypeScript |
-| [**neonpx**](https://github.com/isalikov/neonpx) | Cyberpunk TUI that shows which dev processes and Docker containers hold your ports — and kills them safely. Single binary, no deps. | C11 |
-| [**radio-record-cli**](https://github.com/isalikov/radio-record-cli) | Keyboard-first terminal radio player with a pure-Rust AAC/HLS audio engine, themes, and media-key support. | Rust · Ratatui |
-| [**quake-III-arena-macos**](https://github.com/isalikov/quake-III-arena-macos) | One-command installer for native Apple Silicon Quake III Arena. Maintained since 2019. | Bash |
+| [cinecut](https://github.com/isalikov/cinecut) | Video editor for AI agents. The agent watches real frames, edits a timeline and exports an MP4. | Rust |
+| [@vacano/ui](https://github.com/vacano-house/vacano-ui) | React 19 component library with 50+ components. [Docs](https://ui.vacano.io) · [Storybook](https://ui.vacano.io/storybook/) | TypeScript, Emotion |
+| [hq-cropper](https://github.com/isalikov/hq-cropper) | Image cropper with zero dependencies. It works with any framework. [Docs](https://hqcropper.dev) | TypeScript |
+| [neonpx](https://github.com/isalikov/neonpx) | Terminal monitor that shows which processes and Docker containers use your ports, and can stop them. | C11 |
+| [radio-record-cli](https://github.com/isalikov/radio-record-cli) | Terminal player for 100+ Radio Record stations, with its own AAC decoder. | Rust |
+| [quake-III-arena-macos](https://github.com/isalikov/quake-III-arena-macos) | One command installs Quake III Arena on a modern Mac, without Rosetta. | Shell |
 
-### 📦 Small libraries & templates
+Smaller packages: [json-joi](https://github.com/isalikov/json-joi) makes a Joi schema from sample JSON,
+[feather-react](https://github.com/isalikov/feather-react) puts Feather icons in one React component,
+and [rust-identicons](https://github.com/isalikov/rust-identicons) generates GitHub-style identicons.
 
-- [**json-joi**](https://github.com/isalikov/json-joi) — turn a sample JSON into a Joi schema (~19k npm downloads/year)
-- [**feather-react**](https://github.com/isalikov/feather-react) — Feather icons as a single React component
-- [**rust-identicons**](https://github.com/isalikov/rust-identicons) — GitHub-style identicon generator CLI
-- [**mekhios-graveyard**](https://github.com/isalikov/mekhios-graveyard) + [**vyraj-anchorages**](https://github.com/isalikov/vyraj-anchorages) — full-stack starter kit: FastAPI + Postgres/pgvector backend and Vue 3 SPA with prerendered pages, both with Docker & CI
+## Stack
 
-### 🧰 Toolbox
+- **Frontend:** TypeScript, React, Vite, Angular, Vue, Redux, Zustand, RxJS, D3, Playwright
+- **Backend:** Node.js, Go, Python, Rust, gRPC, NATS, PostgreSQL, MongoDB, ClickHouse
+- **Delivery:** Docker, Nomad, nginx, Caddy, Grafana, GitHub Actions, GitLab CI, Drone
+- **AI:** RAG, agent skills, assistants, code review
 
-- **Daily:** TypeScript · React · Vite · Vitest · Storybook · pnpm · Docker
-- **Also:** Rust · C · Go · Python (FastAPI, SQLAlchemy) · Vue 3 · Postgres · Helm · CI/CD
-- **Lately:** MCP servers and Claude Code workflows for AI-assisted development
+## Outside work
+
+I studied mathematics and programming at Ural Federal University. Electronics has been my hobby since childhood.
+When my internet provider had no TV app for Apple TV, I wrote one in Swift.
